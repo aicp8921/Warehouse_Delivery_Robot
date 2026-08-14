@@ -17,8 +17,9 @@ This project implements an automated guided vehicle (AGV) designed for smart war
 ## 📂 Project Structure
 
 ```
-├── Warehouse_Rover.ino     # Main master controller source code (ESP32 / Arduino)
-├── README.md               # Project documentation
+├── Warehouse_Delivery_Robot - Code.ino          # Main master controller source code (ESP32 / Arduino)
+├── WarehouseDeliveryRobot - Report.pdf          # Project documentation
+├── README.md                            
 
 
 ```
